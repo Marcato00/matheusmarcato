@@ -1,31 +1,44 @@
-# Olá! Eu sou o Matheus Marcato
+👋 Olá! Eu sou o Matheus Marcato
 
-Sou um desenvolvedor Front-End apaixonado por criar **interfaces interativas, responsivas e de alta qualidade**. Estou sempre em busca de novas soluções e estou focado em aperfeiçoar minhas habilidades em **React**, **JavaScript**, **HTML**, **CSS**, e **boas práticas de desenvolvimento**.
+Sou um desenvolvedor Backend apaixonado por criar APIs escaláveis, seguras e de alta performance, sempre com foco em qualidade e boas práticas.
+Estou em constante evolução e atualmente foco meus estudos em Java, Spring Boot, bancos de dados relacionais e microsserviços — tecnologias essenciais para fintechs, bancos e bigtechs.
 
-**Tecnologias e Ferramentas que uso e estudo:**
-- **HTML5 / CSS3** – para criar estruturas e estilos sólidos e acessíveis.  
-- **JavaScript** – para criar interatividade e lógica dinâmica em sites.  
-- **React** – para construir interfaces de usuário modernas e escaláveis.  
-- **Git e GitHub** – para controle de versão e colaboração.
+🚀 Tecnologias e Ferramentas que uso e estudo:
 
-**Experiência Profissional e Projetos:**
-Atualmente, estou focado em expandir meu portfólio de Front-End, com a criação de projetos práticos que me desafiem a aplicar as tecnologias que estou aprendendo.
+- Java & Spring Boot – para desenvolvimento de sistemas robustos.
 
-Aqui estão alguns projetos que estou desenvolvendo ou finalizei até o momento:
+- APIs RESTful – para integração entre serviços.
 
-- **Catálogo de Livros** – Um site simples para exibir uma lista de livros, permitindo buscar, filtrar e ordenar. (HTML, CSS, JS)
-- **Clone do Spotify** – Um projeto em andamento que visa criar uma réplica funcional da interface do Spotify.
-- **Sistema de Adoção de Cães** – Projeto com React + JSON Server, criando uma API simples para gerenciar os dados de cães disponíveis para adoção.
+- SQL (MySQL, PostgreSQL) – para modelagem e persistência de dados.
 
-**Ferramentas e Soft Skills**:
-- **Ferramentas**: VS Code, Git, GitHub
-- **Soft Skills**: Comunicação clara, resolução de problemas, trabalho em equipe e organização
+- Git & GitHub – para versionamento e colaboração.
 
-**Objetivo**:  
-Meu objetivo é continuar aprofundando meus conhecimentos em **desenvolvimento Front-End** e criar soluções que proporcionem **experiências incríveis para os usuários**. Estou aberto a novos desafios, oportunidades de aprendizado e projetos colaborativos.
+- Docker & Cloud (AWS/GCP) – em evolução, para deploy e escalabilidade.
 
-**Vamos conversar!**  
-- [LinkedIn](https://www.linkedin.com/in/matheus-marcato-dev/)  
+📌 Projetos em Destaque
+
+- Digital Wallet API – em desenvolvimento 🚧
+API de carteira digital com cadastro de usuários, transferências e extrato.
+
+- Payment Gateway Simulation – planejado ⏳
+Simulação de sistema de pagamentos com autenticação e persistência em banco de dados.
+
+- Microservices Banking App – em breve 🔜
+Aplicação em microsserviços para contas, usuários e transações financeiras.
+
+🛠 Ferramentas & Soft Skills
+
+- Ferramentas: VS Code, IntelliJ IDEA, Git, Docker
+
+- Soft Skills: Raciocínio analítico, resolução de problemas, disciplina e visão estratégica de negócios, comunicação
+
+🎯 Objetivo
+
+Meu objetivo é consolidar minha carreira como Backend Developer em Java, atuando em projetos de grande impacto em bancos, fintechs e bigtechs, e a médio prazo conquistar posições de maior responsabilidade e liderança técnica.
+
+🌐 Vamos conversar!
+ 
+- [LinkedIn](https://www.linkedin.com/in/matheus-marcato00/)  
 - [E-mail](mailto:matheus.marcato00@gmail.com)
 - [Clique aqui para me chamar!](https://wa.me/5512996570991)
 
