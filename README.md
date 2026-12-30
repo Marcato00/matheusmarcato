@@ -1,45 +1,75 @@
-👋 Olá! Eu sou o Matheus Marcato
+<p align="center">
+  <img src="assets/header.svg" alt="Matheus Marcato — tecnologia com propósito" width="100%">
+</p>
 
-Sou um desenvolvedor Backend apaixonado por criar APIs escaláveis, seguras e de alta performance, sempre com foco em qualidade e boas práticas.
-Estou em constante evolução e atualmente foco meus estudos em Java, Spring Boot, bancos de dados relacionais e microsserviços — tecnologias essenciais para fintechs, bancos e bigtechs.
+<p align="center">
+  <a href="README.en.md">English version</a> ·
+  <a href="#projetos">Projetos</a> ·
+  <a href="LAB.md">Caderno de ideias</a> ·
+  <a href="https://www.linkedin.com/in/matheus-marcato00/">LinkedIn</a>
+</p>
 
-🚀 Tecnologias e Ferramentas que uso e estudo:
+# Olá, eu sou o Matheus.
 
-- Java & Spring Boot – para desenvolvimento de sistemas robustos.
+**Menos ruído. Mais engenharia.**
 
-- APIs RESTful – para integração entre serviços.
+Sou estudante de Análise e Desenvolvimento de Sistemas e estou construindo minha carreira na interseção entre engenharia de software, inteligência artificial e negócios. Minha experiência com operações no setor veterinário me mostrou que os melhores sistemas nascem de problemas reais — e precisam funcionar para as pessoas que os utilizam todos os dias.
 
-- SQL (MySQL, PostgreSQL) – para modelagem e persistência de dados.
+Gosto de entender como uma operação funciona antes de decidir o que automatizar, integrar ou construir. É dessa visão que nasce a ORCENDRA, minha iniciativa de serviços de sistemas e IA para empresas.
 
-- Git & GitHub – para versionamento e colaboração.
+## Em que estou trabalhando
 
-- Docker & Cloud (AWS/GCP) – em evolução, para deploy e escalabilidade.
+| Minha frente | O que busco construir |
+| :--- | :--- |
+| **Software & Backend** | APIs, integrações e serviços que resolvam problemas com simplicidade e confiabilidade. |
+| **IA aplicada** | Automações inteligentes, apoio à tomada de decisão e fluxos com supervisão humana. |
+| **Cloud & arquitetura** | Ambientes reproduzíveis, sistemas seguros e uma base preparada para crescer. |
+| **Produto & negócios** | Soluções que melhorem a experiência das pessoas e entreguem valor mensurável. |
 
-📌 Projetos em Destaque
+## Projetos
 
-- Digital Wallet API – em desenvolvimento 🚧
-API de carteira digital com cadastro de usuários, transferências e extrato.
+### Em construção
 
-- Payment Gateway Simulation – planejado ⏳
-Simulação de sistema de pagamentos com autenticação e persistência em banco de dados.
+**ORCENDRA · Sistemas e IA**
 
-- Microservices Banking App – em breve 🔜
-Aplicação em microsserviços para contas, usuários e transações financeiras.
+Uma iniciativa de serviços B2B, voltada a transformar problemas operacionais em soluções digitais, integrações e automações. A proposta é entender o problema, validar a necessidade e construir o que realmente gera valor.
 
-🛠 Ferramentas & Soft Skills
+**Tecnologia para o setor veterinário**
 
-- Ferramentas: VS Code, IntelliJ IDEA, Git, Docker
+Projetos de digitalização, sistemas e automação inspirados em desafios da operação veterinária. Parte desse trabalho é privado, por isso não disponibilizo código, dados ou detalhes internos aqui.
 
-- Soft Skills: Raciocínio analítico, resolução de problemas, disciplina e visão estratégica de negócios, comunicação
+### Repositórios públicos
 
-🎯 Objetivo
+| Projeto | Sobre |
+| :--- | :--- |
+| [Estudos & experimentos](https://github.com/Marcato00/estudos) | Registro da minha jornada de aprendizado, exercícios, cursos e projetos de programação. |
+| [Raiju Esports](https://github.com/Marcato00/raiju-esports-site) | Protótipo de portal responsivo para e-sports com navegação, agenda e resultados. |
+| [Hospital Veterinário Taubaté](https://github.com/Marcato00/hospitalveterinariotaubate) | Projeto web com páginas institucionais, blog e transparência. |
 
-Meu objetivo é consolidar minha carreira como Backend Developer em Java, atuando em projetos de grande impacto em bancos, fintechs e bigtechs, e a médio prazo conquistar posições de maior responsabilidade e liderança técnica.
+## Minha evolução técnica
 
-🌐 Vamos conversar!
- 
-- [LinkedIn](https://www.linkedin.com/in/matheus-marcato00/)  
-- [E-mail](mailto:matheus.marcato00@gmail.com)
-- [Clique aqui para me chamar!](https://wa.me/5512996570991)
+| Área | Tecnologias e temas de estudo |
+| :--- | :--- |
+| Linguagens e backend | `Python` · `Java` · `APIs REST` |
+| Dados | `SQL` · `PostgreSQL` · Modelagem de dados |
+| IA e automação | Integração de modelos · `n8n` · Automação de processos |
+| Engenharia e infraestrutura | `Git` · `GitHub` · `Docker` · Cloud |
 
-🚀 **Sempre em busca de evoluir como desenvolvedor Front-End e contribuir para a comunidade tech!** 🚀
+Minha prioridade é aprofundar Python, engenharia de backend, IA aplicada e fundamentos de cloud, sem deixar de lado testes, segurança e documentação.
+
+## Como eu penso
+
+- **Problema antes da ferramenta.** Tecnologia é um meio, não o objetivo.
+- **Simples antes de complexo.** Um sistema só deve crescer em complexidade quando precisar.
+- **Automatizar com responsabilidade.** Ganhar eficiência não significa perder controle.
+- **Aprender construindo.** Cada projeto é uma oportunidade de testar, documentar e evoluir.
+
+Tenho interesse especial em arquitetura de software, automação, inteligência artificial aplicada a negócios e liderança técnica. No meu [caderno de ideias](LAB.md), registro hipóteses e experimentos que quero explorar.
+
+## Vamos conversar?
+
+[LinkedIn](https://www.linkedin.com/in/matheus-marcato00/) · [E-mail](mailto:matheus.marcato00@gmail.com) · [GitHub](https://github.com/Marcato00)
+
+---
+
+<p align="center"><sub>Construindo, aprendendo e evoluindo a cada projeto.</sub></p>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Matheus Marcato</title>
+  <desc id="desc">Identidade visual escura, com detalhe em laranja e monograma geométrico. Software, IA e Cloud.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101217"/>
+      <stop offset="1" stop-color="#07080B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFB166"/>
+      <stop offset="1" stop-color="#E65E23"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#F47C3B" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#F47C3B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect x="800" width="400" height="320" fill="url(#grid)"/>
+    <ellipse cx="1008" cy="165" rx="260" ry="220" fill="url(#glow)"/>
+    <path d="M835 0L693 320M887 0L745 320M1164 0L1022 320" stroke="#FFFFFF" stroke-opacity=".05" fill="none"/>
+    <rect x="0" width="9" height="320" fill="url(#accent)"/>
+    <rect x="52" y="56" width="38" height="4" rx="2" fill="#F99151"/>
+    <text x="104" y="63" fill="#E7A378" font-family="monospace" font-size="15" font-weight="600" letter-spacing="2">SOFTWARE / IA / CLOUD</text>
+    <text x="52" y="160" fill="#F4F4F5" font-family="Arial, Helvetica, sans-serif" font-size="73" font-weight="700" letter-spacing="-3">Matheus Marcato</text>
+    <text x="56" y="210" fill="#BFC2C8" font-family="Arial, Helvetica, sans-serif" font-size="27" letter-spacing=".15">Engenharia de software com propósito.</text>
+    <path d="M56 252H678" stroke="#FFFFFF" stroke-opacity=".10"/>
+    <text x="56" y="278" fill="#9CA3AF" font-family="monospace" font-size="15" letter-spacing="1.1">@Marcato00</text>
+    <g transform="translate(860 52)">
+      <rect width="236" height="216" rx="22" fill="#121419" stroke="#FFFFFF" stroke-opacity=".12"/>
+      <path d="M19 54V22H51M185 22H217V54M19 162V194H51M185 194H217V162" fill="none" stroke="#F99151" stroke-opacity=".70" stroke-width="2"/>
+      <path d="M53 157V61L92 108L118 76L144 108L183 61V157" stroke="url(#accent)" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+      <path d="M70 157H166" stroke="#D8D8DB" stroke-opacity=".18" stroke-width="2"/>
+      <rect x="114" y="151" width="8" height="8" rx="1" fill="#FFB166"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="19.5" fill="none" stroke="#FFFFFF" stroke-opacity=".14"/>
+</svg>
